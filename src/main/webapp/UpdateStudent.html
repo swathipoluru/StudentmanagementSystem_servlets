@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Update Student</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: url("https://www.pixelstalk.net/wp-content/uploads/2016/06/HD-Black-and-Blue-Pictures.png") no-repeat;
+            backgroung-size:cover;
+            padding: 40px;
+        }
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+        form {
+            background: trasparent;
+            width: 400px;
+            margin: auto;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px #aaa;
+        }
+        label {
+            display: block;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+        input, textarea {
+         
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            background-color: transparent;
+        }
+        button {
+            margin-top: 15px;
+            width: 100%;
+            padding: 10px;
+            background: #28a745;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #218838;
+        }
+        .logo1{
+       
+        margin-top:100px;
+        
+        }
+    </style>
+</head>
+<body>
+<div class="logo1">
+    <h2 style="color:white">Update Student by ID</h2>
+
+    <form action="UpdateStudent" method="post">
+        <label for="sid">Enter Student ID:</label>
+        <input type="text" id="sid" name="sid" required>
+
+        <label for="sname">New Name:</label>
+        <input type="text" id="sname" name="sname">
+
+        
+        <button type="submit">Update Student</button>
+    </form>
+    </div>
+
+</body>
+</html>

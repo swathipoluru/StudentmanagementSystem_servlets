@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Select Student by ID</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: url("https://png.pngtree.com/background/20230425/original/pngtree-blue-and-white-background-with-blue-lights-and-glitter-picture-image_2477217.jpg") no-repeat;
+            background-size:cover;
+            padding: 40px;
+        }
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+        form {
+            
+            width: 400px;
+            margin: auto;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px #aaa;
+        }
+        label {
+            display: block;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+        input {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            background-color:transparent;
+        }
+        button, .home-btn {
+            margin-top: 15px;
+            width: 100%;
+            padding: 10px;
+            background: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #0056b3;
+        }
+        .home-btn {
+            background: #17a2b8;
+            text-align: center;
+            display: block;
+            text-decoration: none;
+        }
+        .home-btn:hover {
+            background: #117a8b;
+        }
+        table {
+            width: 80%;
+            margin: 20px auto;
+            border-collapse: collapse;
+            background: white;
+            box-shadow: 0px 0px 10px #aaa;
+        }
+        th, td {
+            border: 1px solid #ccc;
+            padding: 10px;
+        }
+        th {
+            background: #007bff;
+            color: white;
+        }
+        #ram{
+        padding-top:100px;
+        }
+    </style>
+</head>
+<body>
+<div id="ram">
+
+    <h2>Search Student by ID</h2>
+
+    <!-- Form to search student by ID -->
+    <form action="Selectstudentbyid" method="get">
+        <label for="sid">Enter Student ID:</label>
+        <input type="text" id="sid" name="sid" required>
+        <button type="submit">Search</button>
+    </form>
+</div>
+   
+
+</body>
+</html>
